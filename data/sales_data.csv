@@ -1,0 +1,301 @@
+order_id,order_date,customer,city,product,category,quantity,unit_price,total_amount
+1,2026-12-09,Customer 16,Mumbai,Mobile Phone,Electronics,1,18000,18000
+2,2026-11-24,Customer 58,Nandurbar,Headphones,Electronics,1,2500,2500
+3,2026-07-02,Customer 2,Pune,Mobile Phone,Electronics,5,18000,90000
+4,2026-09-20,Customer 2,Nandurbar,Office Chair,Furniture,2,8500,17000
+5,2026-07-08,Customer 29,Nandurbar,Office Chair,Furniture,5,8500,42500
+6,2026-03-23,Customer 28,Nashik,Desk,Furniture,1,12000,12000
+7,2026-04-25,Customer 22,Pune,Desk,Furniture,2,12000,24000
+8,2026-02-12,Customer 55,Nashik,Mobile Phone,Electronics,4,18000,72000
+9,2026-12-15,Customer 35,Pune,Desk,Furniture,1,12000,12000
+10,2026-09-10,Customer 54,Nandurbar,Pen Pack,Stationery,1,250,250
+11,2026-04-23,Customer 5,Pune,Notebook,Stationery,5,120,600
+12,2026-02-28,Customer 15,Pune,Office Chair,Furniture,3,8500,25500
+13,2026-08-21,Customer 54,Nashik,Pen Pack,Stationery,3,250,750
+14,2026-06-07,Customer 43,Nashik,Headphones,Electronics,3,2500,7500
+15,2026-11-06,Customer 35,Mumbai,Mobile Phone,Electronics,5,18000,90000
+16,2026-07-09,Customer 60,Nandurbar,Headphones,Electronics,4,2500,10000
+17,2026-01-08,Customer 53,Pune,Office Chair,Furniture,3,8500,25500
+18,2026-05-03,Customer 14,Nandurbar,Notebook,Stationery,4,120,480
+19,2026-11-16,Customer 26,Nagpur,Notebook,Stationery,2,120,240
+20,2026-03-08,Customer 48,Nandurbar,Headphones,Electronics,3,2500,7500
+21,2026-07-19,Customer 26,Nashik,Desk,Furniture,5,12000,60000
+22,2026-09-16,Customer 6,Pune,Office Chair,Furniture,2,8500,17000
+23,2026-11-06,Customer 51,Nagpur,Mobile Phone,Electronics,2,18000,36000
+24,2026-07-20,Customer 30,Nandurbar,Mobile Phone,Electronics,4,18000,72000
+25,2026-01-22,Customer 47,Pune,Desk,Furniture,5,12000,60000
+26,2026-02-10,Customer 28,Mumbai,Desk,Furniture,3,12000,36000
+27,2026-12-24,Customer 17,Nandurbar,Water Bottle,Home,1,499,499
+28,2026-02-28,Customer 41,Nashik,Headphones,Electronics,5,2500,12500
+29,2026-06-25,Customer 11,Nandurbar,Office Chair,Furniture,2,8500,17000
+30,2026-06-16,Customer 2,Pune,Laptop,Electronics,5,55000,275000
+31,2026-04-02,Customer 16,Nandurbar,Notebook,Stationery,3,120,360
+32,2026-12-16,Customer 53,Pune,Mobile Phone,Electronics,1,18000,18000
+33,2026-11-16,Customer 36,Mumbai,Headphones,Electronics,2,2500,5000
+34,2026-10-14,Customer 14,Nandurbar,Desk,Furniture,5,12000,60000
+35,2026-07-22,Customer 42,Nashik,Office Chair,Furniture,3,8500,25500
+36,2026-08-04,Customer 16,Mumbai,Water Bottle,Home,5,499,2495
+37,2026-01-19,Customer 36,Mumbai,Mobile Phone,Electronics,3,18000,54000
+38,2026-02-23,Customer 41,Pune,Office Chair,Furniture,1,8500,8500
+39,2026-01-28,Customer 22,Pune,Office Chair,Furniture,1,8500,8500
+40,2026-11-16,Customer 14,Nandurbar,Office Chair,Furniture,3,8500,25500
+41,2026-10-16,Customer 16,Nagpur,Headphones,Electronics,5,2500,12500
+42,2026-02-04,Customer 43,Nagpur,Pen Pack,Stationery,2,250,500
+43,2026-07-15,Customer 56,Pune,Notebook,Stationery,4,120,480
+44,2026-07-24,Customer 22,Pune,Mobile Phone,Electronics,1,18000,18000
+45,2026-04-18,Customer 29,Mumbai,Office Chair,Furniture,2,8500,17000
+46,2026-05-15,Customer 16,Pune,Pen Pack,Stationery,2,250,500
+47,2026-02-02,Customer 42,Nandurbar,Water Bottle,Home,5,499,2495
+48,2026-04-06,Customer 27,Nagpur,Laptop,Electronics,1,55000,55000
+49,2026-07-02,Customer 11,Nagpur,Water Bottle,Home,2,499,998
+50,2026-05-26,Customer 51,Nagpur,Laptop,Electronics,4,55000,220000
+51,2026-12-24,Customer 51,Nandurbar,Desk,Furniture,4,12000,48000
+52,2026-04-10,Customer 14,Pune,Water Bottle,Home,2,499,998
+53,2026-01-02,Customer 38,Nagpur,Laptop,Electronics,3,55000,165000
+54,2026-09-03,Customer 55,Mumbai,Headphones,Electronics,1,2500,2500
+55,2026-02-22,Customer 56,Mumbai,Mobile Phone,Electronics,5,18000,90000
+56,2026-10-08,Customer 38,Nandurbar,Pen Pack,Stationery,1,250,250
+57,2026-02-14,Customer 43,Nandurbar,Laptop,Electronics,5,55000,275000
+58,2026-04-22,Customer 46,Nashik,Notebook,Stationery,3,120,360
+59,2026-07-05,Customer 43,Nashik,Office Chair,Furniture,3,8500,25500
+60,2026-02-01,Customer 30,Nandurbar,Water Bottle,Home,3,499,1497
+61,2026-09-07,Customer 33,Nashik,Mobile Phone,Electronics,1,18000,18000
+62,2026-02-08,Customer 24,Nashik,Headphones,Electronics,3,2500,7500
+63,2026-09-23,Customer 20,Nandurbar,Headphones,Electronics,4,2500,10000
+64,2026-05-22,Customer 7,Mumbai,Laptop,Electronics,5,55000,275000
+65,2026-02-24,Customer 36,Mumbai,Desk,Furniture,1,12000,12000
+66,2026-10-07,Customer 46,Nashik,Desk,Furniture,3,12000,36000
+67,2026-09-16,Customer 17,Pune,Office Chair,Furniture,3,8500,25500
+68,2026-05-02,Customer 1,Nashik,Mobile Phone,Electronics,4,18000,72000
+69,2026-03-24,Customer 29,Nandurbar,Headphones,Electronics,3,2500,7500
+70,2026-01-04,Customer 5,Mumbai,Pen Pack,Stationery,5,250,1250
+71,2026-10-18,Customer 10,Nagpur,Laptop,Electronics,3,55000,165000
+72,2026-05-12,Customer 58,Pune,Headphones,Electronics,1,2500,2500
+73,2026-11-08,Customer 43,Pune,Notebook,Stationery,2,120,240
+74,2026-07-20,Customer 48,Mumbai,Notebook,Stationery,5,120,600
+75,2026-03-14,Customer 2,Mumbai,Office Chair,Furniture,2,8500,17000
+76,2026-11-28,Customer 48,Mumbai,Notebook,Stationery,4,120,480
+77,2026-12-04,Customer 25,Pune,Desk,Furniture,2,12000,24000
+78,2026-04-27,Customer 59,Nagpur,Water Bottle,Home,2,499,998
+79,2026-04-08,Customer 2,Mumbai,Notebook,Stationery,3,120,360
+80,2026-05-28,Customer 5,Nashik,Pen Pack,Stationery,3,250,750
+81,2026-07-22,Customer 54,Nandurbar,Notebook,Stationery,5,120,600
+82,2026-02-09,Customer 12,Nandurbar,Notebook,Stationery,1,120,120
+83,2026-02-20,Customer 28,Nashik,Desk,Furniture,1,12000,12000
+84,2026-10-17,Customer 8,Nagpur,Notebook,Stationery,4,120,480
+85,2026-01-23,Customer 28,Pune,Office Chair,Furniture,3,8500,25500
+86,2026-07-03,Customer 43,Nashik,Office Chair,Furniture,3,8500,25500
+87,2026-12-10,Customer 33,Nashik,Notebook,Stationery,1,120,120
+88,2026-07-23,Customer 19,Nandurbar,Pen Pack,Stationery,3,250,750
+89,2026-07-22,Customer 25,Mumbai,Headphones,Electronics,2,2500,5000
+90,2026-09-27,Customer 1,Nashik,Desk,Furniture,4,12000,48000
+91,2026-07-26,Customer 38,Nandurbar,Desk,Furniture,2,12000,24000
+92,2026-08-15,Customer 44,Mumbai,Notebook,Stationery,4,120,480
+93,2026-11-03,Customer 19,Nandurbar,Water Bottle,Home,2,499,998
+94,2026-04-22,Customer 20,Mumbai,Notebook,Stationery,1,120,120
+95,2026-01-02,Customer 16,Nagpur,Office Chair,Furniture,2,8500,17000
+96,2026-07-21,Customer 37,Mumbai,Mobile Phone,Electronics,4,18000,72000
+97,2026-07-08,Customer 10,Pune,Pen Pack,Stationery,4,250,1000
+98,2026-04-06,Customer 52,Nandurbar,Mobile Phone,Electronics,4,18000,72000
+99,2026-09-08,Customer 59,Pune,Water Bottle,Home,1,499,499
+100,2026-08-22,Customer 34,Nandurbar,Water Bottle,Home,2,499,998
+101,2026-10-27,Customer 47,Nandurbar,Notebook,Stationery,4,120,480
+102,2026-08-06,Customer 48,Nagpur,Pen Pack,Stationery,5,250,1250
+103,2026-04-27,Customer 41,Nashik,Water Bottle,Home,3,499,1497
+104,2026-05-15,Customer 5,Nashik,Water Bottle,Home,2,499,998
+105,2026-06-11,Customer 58,Nandurbar,Office Chair,Furniture,3,8500,25500
+106,2026-03-08,Customer 25,Mumbai,Mobile Phone,Electronics,2,18000,36000
+107,2026-07-14,Customer 22,Nandurbar,Office Chair,Furniture,1,8500,8500
+108,2026-01-07,Customer 54,Nagpur,Water Bottle,Home,4,499,1996
+109,2026-12-01,Customer 55,Nandurbar,Pen Pack,Stationery,5,250,1250
+110,2026-01-12,Customer 20,Nagpur,Pen Pack,Stationery,4,250,1000
+111,2026-12-24,Customer 35,Nandurbar,Pen Pack,Stationery,5,250,1250
+112,2026-04-09,Customer 28,Nagpur,Office Chair,Furniture,4,8500,34000
+113,2026-06-22,Customer 44,Nagpur,Laptop,Electronics,4,55000,220000
+114,2026-03-20,Customer 35,Pune,Headphones,Electronics,4,2500,10000
+115,2026-10-22,Customer 2,Pune,Pen Pack,Stationery,5,250,1250
+116,2026-08-06,Customer 4,Nashik,Pen Pack,Stationery,2,250,500
+117,2026-04-15,Customer 21,Nashik,Pen Pack,Stationery,3,250,750
+118,2026-07-09,Customer 54,Pune,Pen Pack,Stationery,3,250,750
+119,2026-12-18,Customer 4,Nashik,Water Bottle,Home,1,499,499
+120,2026-11-02,Customer 49,Pune,Office Chair,Furniture,1,8500,8500
+121,2026-01-20,Customer 10,Mumbai,Office Chair,Furniture,2,8500,17000
+122,2026-11-04,Customer 37,Mumbai,Headphones,Electronics,4,2500,10000
+123,2026-06-06,Customer 39,Nandurbar,Water Bottle,Home,3,499,1497
+124,2026-05-04,Customer 38,Pune,Mobile Phone,Electronics,2,18000,36000
+125,2026-11-13,Customer 26,Mumbai,Desk,Furniture,5,12000,60000
+126,2026-12-27,Customer 41,Mumbai,Mobile Phone,Electronics,5,18000,90000
+127,2026-11-20,Customer 52,Pune,Mobile Phone,Electronics,3,18000,54000
+128,2026-09-14,Customer 43,Nashik,Laptop,Electronics,3,55000,165000
+129,2026-11-11,Customer 1,Nagpur,Mobile Phone,Electronics,5,18000,90000
+130,2026-07-12,Customer 41,Nagpur,Water Bottle,Home,1,499,499
+131,2026-03-24,Customer 34,Nashik,Headphones,Electronics,4,2500,10000
+132,2026-07-27,Customer 47,Nandurbar,Water Bottle,Home,4,499,1996
+133,2026-04-27,Customer 60,Pune,Desk,Furniture,3,12000,36000
+134,2026-04-25,Customer 30,Nandurbar,Desk,Furniture,4,12000,48000
+135,2026-01-16,Customer 55,Nashik,Pen Pack,Stationery,3,250,750
+136,2026-04-12,Customer 52,Nashik,Headphones,Electronics,4,2500,10000
+137,2026-10-23,Customer 57,Nashik,Notebook,Stationery,3,120,360
+138,2026-04-03,Customer 16,Nagpur,Laptop,Electronics,5,55000,275000
+139,2026-04-23,Customer 31,Nagpur,Water Bottle,Home,5,499,2495
+140,2026-02-10,Customer 15,Nagpur,Water Bottle,Home,1,499,499
+141,2026-11-19,Customer 24,Nagpur,Office Chair,Furniture,3,8500,25500
+142,2026-12-18,Customer 22,Nashik,Notebook,Stationery,4,120,480
+143,2026-05-09,Customer 15,Pune,Water Bottle,Home,3,499,1497
+144,2026-02-24,Customer 35,Mumbai,Office Chair,Furniture,3,8500,25500
+145,2026-12-16,Customer 18,Nandurbar,Office Chair,Furniture,2,8500,17000
+146,2026-04-10,Customer 15,Nashik,Desk,Furniture,1,12000,12000
+147,2026-01-23,Customer 35,Mumbai,Headphones,Electronics,3,2500,7500
+148,2026-01-18,Customer 19,Mumbai,Desk,Furniture,1,12000,12000
+149,2026-01-19,Customer 19,Nagpur,Water Bottle,Home,1,499,499
+150,2026-06-06,Customer 4,Nashik,Water Bottle,Home,4,499,1996
+151,2026-02-13,Customer 32,Pune,Water Bottle,Home,1,499,499
+152,2026-03-26,Customer 37,Nashik,Laptop,Electronics,2,55000,110000
+153,2026-02-18,Customer 49,Nagpur,Mobile Phone,Electronics,2,18000,36000
+154,2026-07-15,Customer 59,Nagpur,Office Chair,Furniture,5,8500,42500
+155,2026-07-10,Customer 37,Nandurbar,Desk,Furniture,5,12000,60000
+156,2026-12-04,Customer 49,Mumbai,Laptop,Electronics,5,55000,275000
+157,2026-11-03,Customer 11,Mumbai,Office Chair,Furniture,3,8500,25500
+158,2026-02-06,Customer 1,Nagpur,Headphones,Electronics,5,2500,12500
+159,2026-08-10,Customer 3,Mumbai,Water Bottle,Home,5,499,2495
+160,2026-12-28,Customer 30,Pune,Desk,Furniture,3,12000,36000
+161,2026-11-19,Customer 43,Mumbai,Office Chair,Furniture,3,8500,25500
+162,2026-09-08,Customer 42,Mumbai,Pen Pack,Stationery,1,250,250
+163,2026-02-02,Customer 11,Nashik,Desk,Furniture,2,12000,24000
+164,2026-02-15,Customer 45,Nashik,Desk,Furniture,4,12000,48000
+165,2026-09-18,Customer 32,Nagpur,Pen Pack,Stationery,3,250,750
+166,2026-01-14,Customer 48,Nashik,Mobile Phone,Electronics,5,18000,90000
+167,2026-02-08,Customer 44,Nandurbar,Desk,Furniture,1,12000,12000
+168,2026-10-02,Customer 49,Mumbai,Laptop,Electronics,3,55000,165000
+169,2026-11-15,Customer 59,Nashik,Water Bottle,Home,5,499,2495
+170,2026-07-21,Customer 53,Nagpur,Headphones,Electronics,5,2500,12500
+171,2026-06-14,Customer 22,Nashik,Mobile Phone,Electronics,4,18000,72000
+172,2026-06-14,Customer 45,Nagpur,Mobile Phone,Electronics,2,18000,36000
+173,2026-09-02,Customer 30,Pune,Desk,Furniture,4,12000,48000
+174,2026-06-04,Customer 50,Nagpur,Notebook,Stationery,3,120,360
+175,2026-08-14,Customer 4,Mumbai,Laptop,Electronics,5,55000,275000
+176,2026-08-21,Customer 29,Pune,Notebook,Stationery,5,120,600
+177,2026-09-05,Customer 60,Nashik,Office Chair,Furniture,3,8500,25500
+178,2026-02-01,Customer 41,Nandurbar,Water Bottle,Home,4,499,1996
+179,2026-05-18,Customer 1,Nandurbar,Office Chair,Furniture,2,8500,17000
+180,2026-04-27,Customer 59,Pune,Pen Pack,Stationery,1,250,250
+181,2026-11-27,Customer 10,Nagpur,Water Bottle,Home,1,499,499
+182,2026-12-09,Customer 27,Nagpur,Desk,Furniture,5,12000,60000
+183,2026-08-18,Customer 10,Nagpur,Water Bottle,Home,2,499,998
+184,2026-09-24,Customer 57,Mumbai,Office Chair,Furniture,5,8500,42500
+185,2026-07-11,Customer 60,Nandurbar,Mobile Phone,Electronics,3,18000,54000
+186,2026-05-24,Customer 20,Nandurbar,Desk,Furniture,1,12000,12000
+187,2026-08-18,Customer 31,Nashik,Water Bottle,Home,2,499,998
+188,2026-09-13,Customer 30,Nashik,Notebook,Stationery,5,120,600
+189,2026-10-13,Customer 15,Nagpur,Office Chair,Furniture,2,8500,17000
+190,2026-12-16,Customer 46,Nagpur,Laptop,Electronics,3,55000,165000
+191,2026-08-02,Customer 9,Nandurbar,Pen Pack,Stationery,2,250,500
+192,2026-08-04,Customer 34,Nagpur,Notebook,Stationery,1,120,120
+193,2026-07-28,Customer 42,Mumbai,Laptop,Electronics,2,55000,110000
+194,2026-05-11,Customer 40,Nagpur,Mobile Phone,Electronics,4,18000,72000
+195,2026-11-28,Customer 35,Nagpur,Mobile Phone,Electronics,3,18000,54000
+196,2026-09-02,Customer 40,Pune,Notebook,Stationery,4,120,480
+197,2026-04-24,Customer 6,Nagpur,Office Chair,Furniture,3,8500,25500
+198,2026-08-06,Customer 45,Nashik,Mobile Phone,Electronics,1,18000,18000
+199,2026-06-26,Customer 4,Nashik,Laptop,Electronics,1,55000,55000
+200,2026-07-05,Customer 16,Nandurbar,Notebook,Stationery,3,120,360
+201,2026-11-26,Customer 12,Mumbai,Pen Pack,Stationery,5,250,1250
+202,2026-10-28,Customer 25,Nandurbar,Headphones,Electronics,1,2500,2500
+203,2026-10-05,Customer 15,Nagpur,Office Chair,Furniture,4,8500,34000
+204,2026-05-22,Customer 1,Nagpur,Desk,Furniture,4,12000,48000
+205,2026-03-03,Customer 29,Nashik,Desk,Furniture,5,12000,60000
+206,2026-12-09,Customer 30,Nashik,Desk,Furniture,4,12000,48000
+207,2026-08-04,Customer 16,Nagpur,Office Chair,Furniture,4,8500,34000
+208,2026-05-23,Customer 19,Pune,Notebook,Stationery,5,120,600
+209,2026-01-19,Customer 56,Pune,Pen Pack,Stationery,3,250,750
+210,2026-04-20,Customer 52,Nashik,Water Bottle,Home,3,499,1497
+211,2026-10-09,Customer 44,Mumbai,Office Chair,Furniture,2,8500,17000
+212,2026-05-26,Customer 29,Pune,Mobile Phone,Electronics,1,18000,18000
+213,2026-02-10,Customer 21,Nagpur,Notebook,Stationery,2,120,240
+214,2026-03-26,Customer 35,Nashik,Headphones,Electronics,2,2500,5000
+215,2026-05-27,Customer 31,Nashik,Desk,Furniture,2,12000,24000
+216,2026-08-03,Customer 10,Mumbai,Notebook,Stationery,1,120,120
+217,2026-06-03,Customer 51,Nagpur,Pen Pack,Stationery,5,250,1250
+218,2026-09-04,Customer 30,Nashik,Laptop,Electronics,3,55000,165000
+219,2026-07-27,Customer 41,Nashik,Desk,Furniture,5,12000,60000
+220,2026-08-01,Customer 40,Nandurbar,Mobile Phone,Electronics,2,18000,36000
+221,2026-04-21,Customer 5,Nagpur,Notebook,Stationery,5,120,600
+222,2026-02-05,Customer 3,Pune,Desk,Furniture,4,12000,48000
+223,2026-02-04,Customer 16,Nandurbar,Desk,Furniture,4,12000,48000
+224,2026-08-12,Customer 43,Nandurbar,Headphones,Electronics,4,2500,10000
+225,2026-12-24,Customer 10,Nagpur,Pen Pack,Stationery,5,250,1250
+226,2026-10-14,Customer 18,Pune,Mobile Phone,Electronics,4,18000,72000
+227,2026-08-15,Customer 16,Nashik,Notebook,Stationery,2,120,240
+228,2026-09-21,Customer 23,Pune,Mobile Phone,Electronics,3,18000,54000
+229,2026-04-04,Customer 55,Nagpur,Pen Pack,Stationery,3,250,750
+230,2026-11-21,Customer 39,Pune,Mobile Phone,Electronics,2,18000,36000
+231,2026-04-05,Customer 51,Nandurbar,Laptop,Electronics,3,55000,165000
+232,2026-09-07,Customer 38,Mumbai,Office Chair,Furniture,1,8500,8500
+233,2026-03-26,Customer 58,Nandurbar,Office Chair,Furniture,3,8500,25500
+234,2026-03-05,Customer 35,Nashik,Laptop,Electronics,3,55000,165000
+235,2026-11-28,Customer 2,Mumbai,Headphones,Electronics,1,2500,2500
+236,2026-04-19,Customer 21,Pune,Laptop,Electronics,3,55000,165000
+237,2026-01-05,Customer 48,Nagpur,Headphones,Electronics,3,2500,7500
+238,2026-08-15,Customer 50,Nashik,Mobile Phone,Electronics,1,18000,18000
+239,2026-09-08,Customer 40,Pune,Mobile Phone,Electronics,4,18000,72000
+240,2026-11-01,Customer 4,Nagpur,Desk,Furniture,4,12000,48000
+241,2026-11-04,Customer 32,Nagpur,Pen Pack,Stationery,4,250,1000
+242,2026-06-20,Customer 10,Pune,Mobile Phone,Electronics,1,18000,18000
+243,2026-10-21,Customer 38,Nandurbar,Headphones,Electronics,3,2500,7500
+244,2026-10-17,Customer 19,Nagpur,Notebook,Stationery,4,120,480
+245,2026-12-04,Customer 55,Nandurbar,Pen Pack,Stationery,1,250,250
+246,2026-08-08,Customer 27,Nashik,Office Chair,Furniture,4,8500,34000
+247,2026-07-24,Customer 7,Nashik,Water Bottle,Home,4,499,1996
+248,2026-11-09,Customer 24,Mumbai,Pen Pack,Stationery,3,250,750
+249,2026-02-27,Customer 6,Pune,Water Bottle,Home,1,499,499
+250,2026-12-24,Customer 24,Mumbai,Pen Pack,Stationery,1,250,250
+251,2026-09-18,Customer 22,Pune,Laptop,Electronics,5,55000,275000
+252,2026-11-25,Customer 28,Pune,Pen Pack,Stationery,3,250,750
+253,2026-05-12,Customer 7,Nandurbar,Desk,Furniture,5,12000,60000
+254,2026-11-16,Customer 15,Pune,Office Chair,Furniture,2,8500,17000
+255,2026-06-04,Customer 49,Nashik,Notebook,Stationery,5,120,600
+256,2026-09-25,Customer 53,Nandurbar,Office Chair,Furniture,4,8500,34000
+257,2026-11-27,Customer 45,Nashik,Laptop,Electronics,5,55000,275000
+258,2026-05-23,Customer 49,Nashik,Laptop,Electronics,2,55000,110000
+259,2026-01-06,Customer 56,Mumbai,Notebook,Stationery,3,120,360
+260,2026-03-24,Customer 41,Pune,Pen Pack,Stationery,1,250,250
+261,2026-04-13,Customer 27,Nagpur,Mobile Phone,Electronics,5,18000,90000
+262,2026-06-10,Customer 47,Nashik,Notebook,Stationery,2,120,240
+263,2026-03-06,Customer 49,Nandurbar,Mobile Phone,Electronics,1,18000,18000
+264,2026-05-15,Customer 43,Nagpur,Laptop,Electronics,1,55000,55000
+265,2026-08-14,Customer 18,Mumbai,Water Bottle,Home,5,499,2495
+266,2026-07-04,Customer 19,Nandurbar,Mobile Phone,Electronics,3,18000,54000
+267,2026-11-10,Customer 3,Mumbai,Water Bottle,Home,5,499,2495
+268,2026-01-01,Customer 14,Nashik,Pen Pack,Stationery,5,250,1250
+269,2026-05-10,Customer 21,Pune,Office Chair,Furniture,2,8500,17000
+270,2026-12-14,Customer 12,Mumbai,Laptop,Electronics,4,55000,220000
+271,2026-12-08,Customer 33,Nandurbar,Pen Pack,Stationery,5,250,1250
+272,2026-07-28,Customer 48,Pune,Notebook,Stationery,1,120,120
+273,2026-08-03,Customer 56,Nashik,Pen Pack,Stationery,1,250,250
+274,2026-07-23,Customer 41,Nagpur,Pen Pack,Stationery,5,250,1250
+275,2026-07-01,Customer 21,Mumbai,Desk,Furniture,1,12000,12000
+276,2026-02-14,Customer 55,Pune,Water Bottle,Home,3,499,1497
+277,2026-10-13,Customer 34,Pune,Office Chair,Furniture,4,8500,34000
+278,2026-12-11,Customer 15,Nashik,Pen Pack,Stationery,3,250,750
+279,2026-09-21,Customer 8,Nandurbar,Headphones,Electronics,1,2500,2500
+280,2026-06-24,Customer 53,Mumbai,Office Chair,Furniture,3,8500,25500
+281,2026-03-09,Customer 13,Mumbai,Office Chair,Furniture,1,8500,8500
+282,2026-03-25,Customer 41,Nagpur,Headphones,Electronics,1,2500,2500
+283,2026-10-15,Customer 44,Nandurbar,Water Bottle,Home,5,499,2495
+284,2026-03-15,Customer 5,Nagpur,Notebook,Stationery,3,120,360
+285,2026-05-19,Customer 4,Nashik,Water Bottle,Home,3,499,1497
+286,2026-08-15,Customer 3,Pune,Mobile Phone,Electronics,3,18000,54000
+287,2026-02-21,Customer 56,Pune,Notebook,Stationery,3,120,360
+288,2026-10-18,Customer 51,Pune,Pen Pack,Stationery,4,250,1000
+289,2026-11-07,Customer 21,Nandurbar,Water Bottle,Home,5,499,2495
+290,2026-03-02,Customer 29,Pune,Water Bottle,Home,5,499,2495
+291,2026-09-21,Customer 12,Pune,Notebook,Stationery,1,120,120
+292,2026-08-17,Customer 34,Nandurbar,Office Chair,Furniture,4,8500,34000
+293,2026-06-10,Customer 25,Nagpur,Headphones,Electronics,3,2500,7500
+294,2026-01-26,Customer 41,Nashik,Notebook,Stationery,5,120,600
+295,2026-02-18,Customer 44,Nagpur,Mobile Phone,Electronics,3,18000,54000
+296,2026-12-28,Customer 43,Nandurbar,Desk,Furniture,3,12000,36000
+297,2026-02-19,Customer 43,Mumbai,Headphones,Electronics,3,2500,7500
+298,2026-11-23,Customer 43,Nagpur,Notebook,Stationery,3,120,360
+299,2026-12-03,Customer 20,Nandurbar,Headphones,Electronics,5,2500,12500
+300,2026-03-22,Customer 45,Nandurbar,Pen Pack,Stationery,3,250,750

@@ -1,0 +1,428 @@
+{
+  "Q1. How big is the business overall?": {
+    "columns": [
+      "total_orders",
+      "total_revenue_inr",
+      "avg_order_value_inr",
+      "total_units_sold"
+    ],
+    "rows": [
+      [
+        300,
+        9800244,
+        32667.48,
+        914
+      ]
+    ]
+  },
+  "Q2. Which category earns the most, and what share of revenue is it?": {
+    "columns": [
+      "category",
+      "orders",
+      "revenue_inr",
+      "revenue_share_pct"
+    ],
+    "rows": [
+      [
+        "Electronics",
+        97,
+        7196500,
+        73.43
+      ],
+      [
+        "Furniture",
+        84,
+        2499000,
+        25.5
+      ],
+      [
+        "Home",
+        39,
+        57884,
+        0.59
+      ],
+      [
+        "Stationery",
+        80,
+        46860,
+        0.48
+      ]
+    ]
+  },
+  "Q3. What are the top 5 products by revenue?": {
+    "columns": [
+      "product",
+      "category",
+      "units_sold",
+      "orders",
+      "revenue_inr"
+    ],
+    "rows": [
+      [
+        "Laptop",
+        "Electronics",
+        88,
+        26,
+        4840000
+      ],
+      [
+        "Mobile Phone",
+        "Electronics",
+        118,
+        40,
+        2124000
+      ],
+      [
+        "Desk",
+        "Furniture",
+        119,
+        38,
+        1428000
+      ],
+      [
+        "Office Chair",
+        "Furniture",
+        126,
+        46,
+        1071000
+      ],
+      [
+        "Headphones",
+        "Electronics",
+        93,
+        31,
+        232500
+      ]
+    ]
+  },
+  "Q4. Which city brings in the most revenue?": {
+    "columns": [
+      "city",
+      "orders",
+      "revenue_inr"
+    ],
+    "rows": [
+      [
+        "Nagpur",
+        60,
+        2250221
+      ],
+      [
+        "Mumbai",
+        52,
+        2187750
+      ],
+      [
+        "Nashik",
+        63,
+        2060323
+      ],
+      [
+        "Pune",
+        61,
+        1786084
+      ],
+      [
+        "Nandurbar",
+        64,
+        1515866
+      ]
+    ]
+  },
+  "Q5. How does revenue move month by month?": {
+    "columns": [
+      "month",
+      "orders",
+      "revenue_inr"
+    ],
+    "rows": [
+      [
+        "2026-01",
+        21,
+        497955
+      ],
+      [
+        "2026-02",
+        31,
+        876702
+      ],
+      [
+        "2026-03",
+        19,
+        498355
+      ],
+      [
+        "2026-04",
+        28,
+        1040135
+      ],
+      [
+        "2026-05",
+        22,
+        1044822
+      ],
+      [
+        "2026-06",
+        17,
+        764943
+      ],
+      [
+        "2026-07",
+        34,
+        894899
+      ],
+      [
+        "2026-08",
+        25,
+        528289
+      ],
+      [
+        "2026-09",
+        25,
+        1032949
+      ],
+      [
+        "2026-10",
+        20,
+        629295
+      ],
+      [
+        "2026-11",
+        32,
+        904552
+      ],
+      [
+        "2026-12",
+        26,
+        1087348
+      ]
+    ]
+  },
+  "Q6. What do our biggest single orders look like?": {
+    "columns": [
+      "order_id",
+      "order_date",
+      "customer",
+      "city",
+      "product",
+      "quantity",
+      "order_value_inr"
+    ],
+    "rows": [
+      [
+        30,
+        "2026-06-16",
+        "Customer 2",
+        "Pune",
+        "Laptop",
+        5,
+        275000
+      ],
+      [
+        57,
+        "2026-02-14",
+        "Customer 43",
+        "Nandurbar",
+        "Laptop",
+        5,
+        275000
+      ],
+      [
+        64,
+        "2026-05-22",
+        "Customer 7",
+        "Mumbai",
+        "Laptop",
+        5,
+        275000
+      ],
+      [
+        138,
+        "2026-04-03",
+        "Customer 16",
+        "Nagpur",
+        "Laptop",
+        5,
+        275000
+      ],
+      [
+        156,
+        "2026-12-04",
+        "Customer 49",
+        "Mumbai",
+        "Laptop",
+        5,
+        275000
+      ],
+      [
+        175,
+        "2026-08-14",
+        "Customer 4",
+        "Mumbai",
+        "Laptop",
+        5,
+        275000
+      ],
+      [
+        251,
+        "2026-09-18",
+        "Customer 22",
+        "Pune",
+        "Laptop",
+        5,
+        275000
+      ],
+      [
+        257,
+        "2026-11-27",
+        "Customer 45",
+        "Nashik",
+        "Laptop",
+        5,
+        275000
+      ],
+      [
+        50,
+        "2026-05-26",
+        "Customer 51",
+        "Nagpur",
+        "Laptop",
+        4,
+        220000
+      ],
+      [
+        113,
+        "2026-06-22",
+        "Customer 44",
+        "Nagpur",
+        "Laptop",
+        4,
+        220000
+      ]
+    ]
+  },
+  "Q7. Orders per category, and what is a typical order worth there?": {
+    "columns": [
+      "category",
+      "orders",
+      "avg_order_value_inr",
+      "units_sold"
+    ],
+    "rows": [
+      [
+        "Electronics",
+        97,
+        74190.72,
+        299
+      ],
+      [
+        "Furniture",
+        84,
+        29750.0,
+        245
+      ],
+      [
+        "Stationery",
+        80,
+        585.75,
+        254
+      ],
+      [
+        "Home",
+        39,
+        1484.21,
+        116
+      ]
+    ]
+  },
+  "Q8. Who are our top 5 customers by total spend?": {
+    "columns": [
+      "customer",
+      "orders",
+      "total_spend_inr"
+    ],
+    "rows": [
+      [
+        "Customer 43",
+        13,
+        633600
+      ],
+      [
+        "Customer 49",
+        7,
+        613100
+      ],
+      [
+        "Customer 51",
+        6,
+        471250
+      ],
+      [
+        "Customer 30",
+        8,
+        419097
+      ],
+      [
+        "Customer 16",
+        11,
+        408455
+      ]
+    ]
+  },
+  "Q9. How many customers are repeat buyers vs one-time buyers?": {
+    "columns": [
+      "customer_type",
+      "customers"
+    ],
+    "rows": [
+      [
+        "Repeat customer",
+        57
+      ],
+      [
+        "One-time customer",
+        3
+      ]
+    ]
+  },
+  "Q10. In which city is the average order worth the most?": {
+    "columns": [
+      "city",
+      "orders",
+      "avg_order_value_inr",
+      "revenue_inr"
+    ],
+    "rows": [
+      [
+        "Mumbai",
+        52,
+        42072.12,
+        2187750
+      ],
+      [
+        "Nagpur",
+        60,
+        37503.68,
+        2250221
+      ],
+      [
+        "Nashik",
+        63,
+        32703.54,
+        2060323
+      ],
+      [
+        "Pune",
+        61,
+        29280.07,
+        1786084
+      ],
+      [
+        "Nandurbar",
+        64,
+        23685.41,
+        1515866
+      ]
+    ]
+  }
+}
